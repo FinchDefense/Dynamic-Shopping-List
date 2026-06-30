@@ -44,9 +44,12 @@
             let input_val = input_ref.value;
             input_ref.value = "";
 
-            document.createElement("ul");
-            document.createElement("input");
-            document.createElement("button");
+            new_ul = document.createElement("ul");
+            new_span = document.createElement("span");
+            new_button = document.createElement("button");
+
+            new_ul.appendChild(new_span);
+            new_ul.appendChild(new_button);
         });
     </script>
   </body>
