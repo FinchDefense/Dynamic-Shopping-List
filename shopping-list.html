@@ -35,12 +35,12 @@
         const input_ref = document.querySelector("input");
         const button_ref = document.querySelector("button");
 
-        button_ref.addEventListener('click', () => {
+        button_ref.addEventListener('click', (event) => {
             // Since the input is wrapped in a form element, 
             // pressing the Enter key will trigger the form to submit. 
             // The call to preventDefault() will prevent the form from refreshing the page so a new item can 
             // be added to the list instead.
-            preventDefault();
+            event.preventDefault();
             let input_val = input_ref.value;
             input_ref.value = "";
 
@@ -55,6 +55,9 @@
             new_button.textContent = "Delete";
 
             ul_ref.appendChild(new_li);
+            new_button.addEventListener('click', () => new_li.remove());
+
+            input_ref.focus();
         });
     </script>
   </body>
