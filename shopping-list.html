@@ -41,12 +41,13 @@
             // The call to preventDefault() will prevent the form from refreshing the page so a new item can 
             // be added to the list instead.
             event.preventDefault();
+
             let input_val = input_ref.value;
             input_ref.value = "";
 
-            new_li = document.createElement("li");
-            new_span = document.createElement("span");
-            new_button = document.createElement("button");
+            let new_li = document.createElement("li");
+            let new_span = document.createElement("span");
+            let new_button = document.createElement("button");
 
             new_li.appendChild(new_span);
             new_li.appendChild(new_button);
